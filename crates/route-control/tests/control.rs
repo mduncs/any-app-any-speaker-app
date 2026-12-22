@@ -498,7 +498,7 @@ fn actual_tailscale_schema_rejects_other_users_and_address_spoofing() {
         &whois,
         &machines[0].user_id,
         "same",
-        "100.83.66.128".parse().unwrap()
+        "100.64.1.4".parse().unwrap()
     )
     .is_err());
     let mut unauthorized: serde_json::Value = serde_json::from_str(&whois).unwrap();
