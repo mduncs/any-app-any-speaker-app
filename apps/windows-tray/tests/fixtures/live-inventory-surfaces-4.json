@@ -1,0 +1,125 @@
+{
+  "apps": [
+    {
+      "category": "unknown",
+      "id": "d:\\any-app-any-speaker-work\\target\\daemon-3\\proof\\20261106-073926-faults-39464\\audio-routed.exe",
+      "is_playing": false,
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "endurance-0",
+      "muted": false,
+      "name": "audio-routed",
+      "private": false,
+      "profile": "listen",
+      "temporary": false,
+      "volume": 1.0
+    },
+    {
+      "category": "unknown",
+      "id": "e:\\unity\\6000.3.25f1\\editor\\unity.exe",
+      "is_playing": false,
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "endurance-0",
+      "muted": false,
+      "name": "Unity Editor",
+      "private": false,
+      "profile": "listen",
+      "temporary": false,
+      "volume": 1.0
+    },
+    {
+      "category": "unknown",
+      "id": "g:\\sbb2-ui\\.sbb\\play-build\\windows\\sbb.exe",
+      "is_playing": false,
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "endurance-0",
+      "muted": false,
+      "name": "sbb",
+      "private": false,
+      "profile": "listen",
+      "temporary": false,
+      "volume": 1.0
+    },
+    {
+      "category": "music",
+      "id": "test:music",
+      "is_playing": true,
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "endurance-0",
+      "muted": false,
+      "name": "Test music source",
+      "private": false,
+      "profile": "listen",
+      "temporary": false,
+      "volume": 1.0
+    }
+  ],
+  "machines": [
+    {
+      "address": "100.64.1.1",
+      "connected": true,
+      "control_port": 51410,
+      "enabled": true,
+      "id": "endurance-0",
+      "is_self": true,
+      "link": "local",
+      "mac_address": "8E-C5-36-0E-64-69",
+      "media_port": 51411,
+      "name": "endurance-0",
+      "online": true,
+      "platform": "windows",
+      "user_id": "1000000000000001"
+    }
+  ],
+  "outputs": [
+    {
+      "id": "{0.0.0.00000000}.{6a4d7852-092b-4b98-a73b-22a28cddd45b}",
+      "is_default": false,
+      "is_virtual": true,
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "endurance-0",
+      "name": "Speakers (Steam Streaming Microphone)",
+      "sample_rate": 48000
+    },
+    {
+      "id": "{0.0.0.00000000}.{976f19df-d36c-49e8-95ea-0c994db0150b}",
+      "is_default": false,
+      "is_virtual": true,
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "endurance-0",
+      "name": "Speakers (Steam Streaming Speakers)",
+      "sample_rate": 48000
+    },
+    {
+      "id": "{0.0.0.00000000}.{9eab132f-c602-4ce6-957a-3e80889a44d3}",
+      "is_default": true,
+      "is_virtual": false,
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "endurance-0",
+      "name": "Speakers (High Definition Audio Device)",
+      "sample_rate": 48000
+    }
+  ],
+  "problems": [],
+  "revision": 12,
+  "routes": [],
+  "rules": {
+    "ducking": false,
+    "fallback_home": true,
+    "feedback_guard": true,
+    "follow_me": false,
+    "profile_by_app": true,
+    "wake": true
+  },
+  "settings": {
+    "enabled": true
+  },
+  "sharing_confirmation_required": false,
+  "this_machine_id": "endurance-0"
+}

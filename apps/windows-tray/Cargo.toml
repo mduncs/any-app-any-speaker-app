@@ -1,0 +1,32 @@
+[package]
+name = "any-app-any-speaker-tray"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.91"
+license = "MIT OR Apache-2.0"
+publish = false
+
+# A standalone surface, never an audio-engine workspace member.
+[workspace]
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json"] }
+
+# Hidden windows sleep (src/sleep.rs). Same versions wry 0.57 uses, so nothing new is built.
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39"
+windows-core = "0.62"
+
+[profile.release]
+strip = true
+lto = "thin"
+codegen-units = 8

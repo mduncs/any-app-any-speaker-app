@@ -1,0 +1,11 @@
+{
+  "name": "any-app-any-speaker-tray-ui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/ui.test.mjs && node tests/nearby.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.0"
+  }
+}

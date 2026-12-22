@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "flyout-fit",
+  "description": "The tray flyout sizes itself to its content and keeps its bottom edge where the tray placed it.",
+  "windows": ["popover"],
+  "permissions": [
+    "core:window:allow-scale-factor", "core:window:allow-inner-size", "core:window:allow-is-visible",
+    "core:window:allow-outer-position", "core:window:allow-set-size", "core:window:allow-set-position"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "surface-events",
+  "description": "Only local surface windows may receive native view selection events.",
+  "windows": ["main", "popover"],
+  "permissions": [
+    "core:event:allow-listen", "core:event:allow-unlisten",
+    "allow-api-request", "allow-start-daemon", "allow-startup-failure", "allow-service-status", "allow-quit-app", "allow-open-view", "allow-set-theme", "allow-meters-visible", "allow-set-default-output", "allow-login-item-status", "allow-set-open-at-login"
+  ]
+}

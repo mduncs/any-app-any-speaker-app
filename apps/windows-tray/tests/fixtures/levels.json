@@ -1,0 +1,237 @@
+{
+  "apps": [
+    {
+      "id": "d:\\any-app-any-speaker-work\\target\\daemon-2\\release\\audio-routed.exe",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-destination",
+      "mixer": null
+    },
+    {
+      "id": "e:\\unity\\6000.3.25f1\\editor\\unity.exe",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-destination",
+      "mixer": null
+    },
+    {
+      "id": "g:\\sbb2-bowling\\.sbb\\play-build\\windows\\sbb.exe",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-destination",
+      "mixer": null
+    },
+    {
+      "id": "test:music",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-destination",
+      "mixer": null
+    },
+    {
+      "id": "d:\\any-app-any-speaker-work\\target\\daemon-2\\release\\audio-routed.exe",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-source",
+      "mixer": null
+    },
+    {
+      "id": "e:\\unity\\6000.3.25f1\\editor\\unity.exe",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-source",
+      "mixer": null
+    },
+    {
+      "id": "g:\\sbb2-bowling\\.sbb\\play-build\\windows\\sbb.exe",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-source",
+      "mixer": null
+    },
+    {
+      "id": "test:music",
+      "level_left": 0.4213749170303345,
+      "level_right": 0.12813246250152588,
+      "machine_id": "surface-source",
+      "mixer": null
+    }
+  ],
+  "outputs": [
+    {
+      "id": "{0.0.0.00000000}.{6a4d7852-092b-4b98-a73b-22a28cddd45b}",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-destination"
+    },
+    {
+      "id": "{0.0.0.00000000}.{976f19df-d36c-49e8-95ea-0c994db0150b}",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-destination"
+    },
+    {
+      "id": "{0.0.0.00000000}.{9eab132f-c602-4ce6-957a-3e80889a44d3}",
+      "level_left": 0.4460926055908203,
+      "level_right": 0.43838679790496826,
+      "machine_id": "surface-destination"
+    },
+    {
+      "id": "{0.0.0.00000000}.{6a4d7852-092b-4b98-a73b-22a28cddd45b}",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-source"
+    },
+    {
+      "id": "{0.0.0.00000000}.{976f19df-d36c-49e8-95ea-0c994db0150b}",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-source"
+    },
+    {
+      "id": "{0.0.0.00000000}.{9eab132f-c602-4ce6-957a-3e80889a44d3}",
+      "level_left": 0.0,
+      "level_right": 0.0,
+      "machine_id": "surface-source"
+    }
+  ],
+  "routes": [
+    {
+      "id": "cfe142eb9e798b48ddf2856ba3a158ab137ae5bb13e923d512735b8d6af52804",
+      "state": "active",
+      "stats": {
+        "backend": {
+          "clock_stall_ms": 7.6808,
+          "device_frames": 379205,
+          "digital_silence": true,
+          "last_packet_age_ms": 3.1380000000000003,
+          "realtime_thread": true,
+          "sample_rate": 48000,
+          "send_queue_ms": 0.5833333333333334,
+          "startup_underruns": 3,
+          "underruns": 0
+        },
+        "bit_exact": false,
+        "buffer_ms": 700.0,
+        "capture_frames": 396508,
+        "capture_glitches": 0,
+        "capture_ms": null,
+        "capture_overruns": 0,
+        "ceiling_ms": 500.0,
+        "channels": 2,
+        "clipped_samples": 0,
+        "codec": "L24",
+        "concealed_frames": 0,
+        "delay_ms": 812.71105,
+        "device_frames": 379205,
+        "device_tap_errors": 0,
+        "device_tap_frames": 373920,
+        "device_underruns": 0,
+        "direct": null,
+        "drift_ppm": 0.0,
+        "dropouts": 0,
+        "engine": {
+          "buffer_depth_frames": 53616,
+          "buffer_depth_ms": 1117.0,
+          "ceiling_exceeded": false,
+          "ceiling_ms": 500.0,
+          "ceiling_reason": null,
+          "clipped_samples": 0,
+          "clock_confidence_ppm": 1000.0,
+          "concealed_frames": 0,
+          "concealed_packets": 0,
+          "concealment_events": 0,
+          "concealment_floor_ms": 0.0,
+          "digital_corrections": 0,
+          "duplicate_packets": 7,
+          "estimated_clock_difference_ppm": 0.0,
+          "expired_resend_packets": 0,
+          "forced_corrections": 1,
+          "foreign_packets": 0,
+          "incidents": [],
+          "inserted_frames": 0,
+          "late_packets": 0,
+          "lateness_p50_ms": 2.0,
+          "lateness_p95_ms": 3.0,
+          "lateness_p999_ms": 69.0,
+          "lateness_p99_ms": 44.0,
+          "lost_packets": 0,
+          "malformed_packets": 0,
+          "max_latency_ms": 1130.0,
+          "max_lateness_ms": 70.5984000000004,
+          "nack_requests": 982,
+          "negative_age_packets": 0,
+          "not_bit_exact": true,
+          "overflow_packets": 0,
+          "quantized_samples": 0,
+          "quiet_corrections": 0,
+          "received_packets": 2049,
+          "recovered_packets": 104,
+          "removed_frames": 432,
+          "rendered_frames": 339840,
+          "reordered_packets": 104,
+          "reprimes": 0,
+          "required_ms": 81.0,
+          "resampled_frames": 0,
+          "resync_discarded_frames": 0,
+          "target_ms": 700.0,
+          "underruns": 0
+        },
+        "events": [],
+        "fallback_gap_ms": null,
+        "forced_corrections": 1,
+        "jitter_history_ms": [],
+        "jitter_ms": 69.0,
+        "media_port": 48411,
+        "network_ms": 0.71105,
+        "not_bit_exact": true,
+        "output_ms": 112.0,
+        "packets_late": 0,
+        "packets_lost": 0,
+        "packets_sent": 2065,
+        "path": "tailnet",
+        "playout_restarts": 0,
+        "quantized_samples": 0,
+        "quiet_corrections": 0,
+        "required_ms": 81.0,
+        "resampling": false,
+        "sample_rate": 48000,
+        "silence_corrections": 0,
+        "source_not_bit_exact": false,
+        "stream_id": 13798028979790795660,
+        "test_signal": true,
+        "transport": {
+          "clock_samples": 77,
+          "datagrams_in": 2401,
+          "last_error": null,
+          "oversized_datagrams": 0,
+          "recv_connection_resets": 0,
+          "recv_errors": 0,
+          "rtt_ms": [
+            3.0176,
+            3.3569,
+            3.3882,
+            3.3882
+          ],
+          "send_errors": 0,
+          "send_would_block": 0,
+          "sender_datagrams_in": 264,
+          "sender_last_error": null,
+          "sender_recv_errors": 0,
+          "sender_send_errors": 0,
+          "sender_send_would_block": 0,
+          "sender_socket_reopen_errors": 0,
+          "sender_socket_reopens": 1,
+          "sender_token_drops": 0,
+          "sender_unknown_source": 0,
+          "socket_reopen_errors": 0,
+          "socket_reopens": 0,
+          "token_drops": 0,
+          "unknown_source": 112
+        },
+        "verifier_checked_frames": 335040,
+        "verifier_errors": 0
+      }
+    }
+  ]
+}

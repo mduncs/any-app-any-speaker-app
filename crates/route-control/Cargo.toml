@@ -1,0 +1,27 @@
+[package]
+name = "route-control"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+audio-types = { path = "../audio-types" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "io-util", "sync", "time", "process", "signal"] }
+axum = { version = "0.8", default-features = false, features = ["http1", "json", "tokio", "query"] }
+getrandom = "0.3"
+# MIT OR Apache-2.0, already in the signature dependency tree.
+sha2 = "0.10"
+futures-util = { version = "0.3", default-features = false, features = ["std"] }
+
+
+# BSD-3-Clause; pure Rust signatures, MSRV 1.81.
+ed25519-dalek = { version = "2.2", default-features = false, features = ["std", "fast", "zeroize"] }
+
+[features]
+macos-compat-check = []
+
+[dev-dependencies]
+backend-null = { path = "../backend-null" }

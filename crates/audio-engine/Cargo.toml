@@ -1,0 +1,12 @@
+[package]
+name = "audio-engine"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+
+[dependencies]
+audio-types = { path = "../audio-types" }
+audio-transport = { path = "../audio-transport" }
+serde = { version = "1", features = ["derive"] }
+rtrb = "0.3"

@@ -1,0 +1,6 @@
+// Inspector facts remain available behind the expanded grid.
+export function inspectorHTML(state, route, {esc, machine, output, appFor, facts, incidentWords}) {
+  if(!route) return '<p class="empty">No routes to inspect yet.</p>';
+  const stats=route.stats ?? {};
+  return `<article class="detail"><h2>${esc(appFor(route)?.name)} → ${esc(output(route.output_id,route.destination_machine_id)?.name ?? 'Default output')}</h2><p>${esc(machine(route.source_machine_id)?.name)} → ${esc(machine(route.destination_machine_id)?.name)}</p><dl class="kv">${facts(stats).map(([k,v])=>`<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl><p class="sub">Capture latency is unmeasured; reported delay is a lower bound.</p><h3>Incident log</h3>${stats.engine?.incidents?.map(i=>`<p>${esc(incidentWords(i,stats.sample_rate))}</p>`).join('') || '<p class="sub">No incidents reported.</p>'}<details><summary>Transport and device details</summary><dl class="kv">${Object.entries(stats).filter(([,v])=>typeof v!=='object').map(([k,v])=>`<dt>${esc(k.replaceAll('_',' '))}</dt><dd>${esc(v ?? 'Not measured')}</dd>`).join('')}${Object.entries(stats.transport ?? {}).map(([k,v])=>`<dt>${esc(k.replaceAll('_',' '))}</dt><dd>${esc(v ?? 'Not measured')}</dd>`).join('')}</dl></details></article>`;
+}

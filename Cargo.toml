@@ -1,0 +1,11 @@
+[workspace]
+resolver = "2"
+members = ["crates/*"]
+exclude = ["third_party", "apps"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+# The Mac has Rust 1.91 and the PC 1.97. Code must build on both.
+rust-version = "1.91"
+publish = false

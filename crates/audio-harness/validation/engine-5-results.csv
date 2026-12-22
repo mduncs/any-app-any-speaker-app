@@ -1,0 +1,5 @@
+case,seconds,ppm,signal,forced_corrections,quiet_corrections,concealed_packets,verifier_errors,held_ms_rounded,required_ms,target_change_frames_rounded,verdict
+soak-startup,600,20,music,0,0,0,0,833.9,20,6426.162,PASS
+quiet,3600,20,music,0,0,0,0,701.1,20,50.565,PASS
+quiet,3600,200,music,75,0,0,0,700.9,20,44.415,PASS
+quiet,3600,20,quiet,0,4,0,0,681.1,20,1010.565,PASS

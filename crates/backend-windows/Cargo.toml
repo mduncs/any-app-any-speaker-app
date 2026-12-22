@@ -1,0 +1,45 @@
+[package]
+name = "backend-windows"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+publish.workspace = true
+license = "MIT"
+description = "Windows WASAPI process capture and event-driven playback"
+
+[features]
+test-support = []
+# Compatibility no-op: local suppression now always uses journaled endpoint routing.
+experimental-local-mute = []
+# Retained for internal diagnostics; public extra exclusions are always refused (W4).
+experimental-selected-capture = []
+
+[[bin]]
+name = "windows-probe"
+path = "src/bin/windows-probe.rs"
+required-features = ["test-support"]
+
+[[bin]]
+name = "windows-route-probe"
+path = "src/bin/windows-route-probe.rs"
+required-features = ["test-support"]
+
+[target.'cfg(windows)'.dependencies]
+audio-types = { path = "../audio-types" }
+windows-core = "0.61.2"
+windows-link = "0.1"
+# MIT OR Apache-2.0; pure Rust PNG encoder.
+png = "0.17"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+windows = { version = "0.61.3", features = [
+    "Win32_Foundation", "Win32_Devices_FunctionDiscovery", "Win32_Media_Audio",
+    "Win32_Media_Audio_Endpoints", "Win32_System_Com", "Win32_System_Com_StructuredStorage",
+    "Win32_System_Threading", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Variant",
+    "Win32_UI_Shell_PropertiesSystem", "Win32_Security",
+    "Win32_Storage_FileSystem",
+    "Win32_System_Performance",
+    "Win32_Graphics_Gdi", "Win32_UI_Shell",
+    "Win32_NetworkManagement_IpHelper", "Win32_NetworkManagement_Ndis",
+    "Win32_NetworkManagement_WiFi", "Win32_Networking_WinSock",
+] }

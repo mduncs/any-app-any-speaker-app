@@ -1,0 +1,38 @@
+{
+  "source": "docs/briefs/engine-2.md: first real Mac to PC Listen run",
+  "seconds": 120,
+  "verified_frames": 5771328,
+  "errors": 0,
+  "dropouts": 0,
+  "concealed": 0,
+  "lost": 0,
+  "recovered_packets": 74,
+  "duplicates": 304,
+  "reordered": 74,
+  "nacks": 381,
+  "lateness_ms": {
+    "p50": 17,
+    "p95": 167,
+    "p99": 292,
+    "p999": 579,
+    "maximum": 620
+  },
+  "target_ms": 606,
+  "ceiling_ms": 500,
+  "corrections": {
+    "total": 1490,
+    "digital": 966,
+    "quiet": 159,
+    "forced": 365,
+    "inserted_frames": 41424,
+    "removed_frames": 30096
+  },
+  "reported_clock_ppm": 368,
+  "old_verdict": "PASS",
+  "expected_new_verdict": "FAIL",
+  "expected_failure_reasons": [
+    "correction budget",
+    "direction reversal",
+    "ceiling"
+  ]
+}
